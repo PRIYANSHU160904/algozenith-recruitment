@@ -77,7 +77,7 @@ export default function ApplicationForm() {
 
     try {
       setLoading(true);
-      const res = await fetch(`http://localhost:8080/submit`, {
+      const res = await fetch(`${import.meta.env.VITE_API_URL}/submit`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),
